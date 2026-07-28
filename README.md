@@ -5,6 +5,7 @@
 CARLA is a graph-grounded legal research system. It combines a structured knowledge graph of U.S. constitutional law with a governed reasoning layer to produce citation-disciplined, provenance-attributed legal analysis — without fabricating authorities or overclaiming coverage.
 
 ---
+<img width="1424" height="792" alt="Screenshot 2026-07-28 at 8 38 46 AM" src="https://github.com/user-attachments/assets/7a494f2c-8bcc-4a33-820b-1db43decaf9e" />
 
 ## The problem CARLA solves
 
