@@ -21,7 +21,7 @@ The tradeoff is deliberate: CARLA will tell you what it does not know rather tha
 
 CARLA operates at two layers:
 
-**The graph layer** — [LexGraph](https://github.com/bruce-antley/us-law-knowledge-graph), a Neo4j knowledge graph of U.S. constitutional law modeled as typed nodes and directed edges. 898 nodes, 1,298 edges, 415 SCOTUS decisions spanning 1803–2024. Cases, doctrines, doctrinal tests, and constitutional provisions are nodes. The relationships between them — ESTABLISHES, MODIFIES, OVERRULES, GOVERNED_BY, INTELLECTUALLY_PRECEDES — are edges with typed attributes. The graph encodes not just what cases exist but how doctrine is organized.
+**The graph layer** — [LexGraph](https://github.com/bruce-antley/us-law-knowledge-graph), a Neo4j knowledge graph of U.S. constitutional law modeled as typed nodes and directed edges. 919 nodes, 1,306 edges, 424 SCOTUS decisions spanning 1803–2024. Cases, doctrines, doctrinal tests, and constitutional provisions are nodes. The relationships between them — ESTABLISHES, MODIFIES, OVERRULES, GOVERNED_BY, INTELLECTUALLY_PRECEDES — are edges with typed attributes. The graph encodes not just what cases exist but how doctrine is organized.
 
 **The reasoning layer** — Kingsfield, a proprietary governance document implemented as a system prompt. Kingsfield encodes the process Levi and Schauer describe: identify the relevant authorities, understand the relationships between them, reason by analogy to the situation at hand. It enforces CRAC structure, mandates gap disclosure, requires full Bluebook citations, and prohibits citation of unverified sources. Kingsfield is not included in this repository.
 
